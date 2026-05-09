@@ -1,0 +1,48 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PaperVault</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1> PaperVault</h1>
+    <p>College Question Paper Library</p>
+  </header>
+
+  <!-- Search Section -->
+  <section class="search-section">
+    <input type="text" id="searchInput" placeholder="Search subject or year..." />
+  </section>
+
+  <!-- Filter Buttons -->
+  <section class="filters">
+    <button class="filter-btn active" data-subject="All">All</button>
+    <button class="filter-btn" data-subject="Math">Math</button>
+    <button class="filter-btn" data-subject="Physics">Physics</button>
+    <button class="filter-btn" data-subject="Programming">Programming</button>
+    <button class="filter-btn" data-subject="Electronics">Electronics</button>
+  </section>
+  <!-- Upload Button -->
+
+<div class="upload-section">
+  <button id="openModalBtn" class="upload-btn">
+    + Upload Paper
+  </button>
+</div>
+ <!-- Papers Container -->
+  <main class="papers-container" id="papersContainer">
+    
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
